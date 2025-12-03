@@ -286,9 +286,3 @@ root@target:~# cat /root/flag.txt
 5. Implement principle of least privilege across the system
 
 ---
-
-## References
-
-- [GTFOBins - Sudo](https://gtfobins.github.io/gtfobins/bash/#sudo)
-- [HackTricks - Linux Privilege Escalation](https://book.hacktricks.xyz/linux-hardening/privilege-escalation)
-- [OWASP - Privilege Escalation](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/03-Testing_for_Privilege_Escalation)
